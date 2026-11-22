@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8da19a5f4eb2c24eba968aa3bbe4155, type: 3}
+  m_Name: Enemy_Guard
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.AI.EnemyProfile
+  displayName:
+    en: Prison guard
+    es: Guardia del penal
+  maxHealth: 60
+  damage: 20
+  armor: 0
+  sweepResistance: 0
+  patrolSpeed: 1.6
+  chaseSpeed: 4.2
+  patrolWait: 1.5
+  visionRange: 8
+  visionHalfAngle: 55
+  closeDetectRange: 1.4
+  hearingRadius: 4
+  suspicionSeconds: 1.2
+  calmDownSeconds: 3
+  reactionSeconds: 0.5
+  loseSightSeconds: 4
+  alertShareRadius: 7
+  attackRange: 1.5
+  attackDepth: 0.9
+  attackWindup: 0.55
+  attackRecovery: 0.55
+  attackCooldown: 0.9
+  attackBox: {x: 1.7, y: 1.5, z: 1.6}
+  staggerSeconds: 0.28
+  stunSeconds: 1.8
+  blockChance: 0
+  blockReduction: 0.7
+  counterWindupScale: 0.6

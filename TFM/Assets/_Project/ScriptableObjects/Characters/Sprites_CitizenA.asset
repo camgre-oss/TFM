@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e148c5f108a2fb489a47f0035e99306, type: 3}
+  m_Name: Sprites_CitizenA
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Core.SpriteSet
+  idle:
+    side:
+    - {fileID: 21300000, guid: 6ab18706fded0304e840326613f108b4, type: 3}
+    - {fileID: 21300000, guid: 623662d8973340f44937acb4186bbad8, type: 3}
+    back:
+    - {fileID: 21300000, guid: 6918d4f564e659c4489c06f3663bf80f, type: 3}
+    - {fileID: 21300000, guid: 721bc0601a3bf0d4a8aeef768fddf737, type: 3}
+    front:
+    - {fileID: 21300000, guid: 081665feb0e6a2847b24a63f39db7338, type: 3}
+    - {fileID: 21300000, guid: 16ee866e1552a914ea381a5a28d200be, type: 3}
+  walk:
+    side:
+    - {fileID: 21300000, guid: f1b23cff97d42be41b5d3e3ad87519e0, type: 3}
+    - {fileID: 21300000, guid: 234adbb1c2869474a8d839298bf4a194, type: 3}
+    - {fileID: 21300000, guid: b46e5615467ea424aa748d2c8d81647f, type: 3}
+    - {fileID: 21300000, guid: 0027fb79f52d7de4883a3536b8e01adc, type: 3}
+    back:
+    - {fileID: 21300000, guid: d383c9524d13e6746a5179f33eb1444f, type: 3}
+    - {fileID: 21300000, guid: f2553c9022cff764abe19b8b0f7a5956, type: 3}
+    - {fileID: 21300000, guid: a07375b54f5796a409977cccc73528cd, type: 3}
+    - {fileID: 21300000, guid: 5981bde5c4f4ee44e8cd52d20d730d58, type: 3}
+    front:
+    - {fileID: 21300000, guid: 003e172a02078b5449fdf26d044995e6, type: 3}
+    - {fileID: 21300000, guid: 09186d1bd95733c419d969052675333d, type: 3}
+    - {fileID: 21300000, guid: 931808b9ea17f024eb7f61eb7eef95c0, type: 3}
+    - {fileID: 21300000, guid: 1849fcb544e4cd24ba59969735dc00a7, type: 3}
+  attack: []
+  block: {fileID: 0}
+  hurt: {fileID: 0}
+  defeated: {fileID: 0}
+  idleFramesPerSecond: 2
+  walkFramesPerSecond: 8

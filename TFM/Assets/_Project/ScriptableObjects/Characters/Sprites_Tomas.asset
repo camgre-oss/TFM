@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e148c5f108a2fb489a47f0035e99306, type: 3}
+  m_Name: Sprites_Tomas
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Core.SpriteSet
+  idle:
+    side:
+    - {fileID: 21300000, guid: 8825eebb3467eff41be7e006b5d89d4b, type: 3}
+    - {fileID: 21300000, guid: 360b42ef2a7cedd46ae300dcafca28bf, type: 3}
+    back:
+    - {fileID: 21300000, guid: 1c873c89684e4444784203bfaaafb15a, type: 3}
+    - {fileID: 21300000, guid: 87281e67af547d648a908795e44e8cb3, type: 3}
+    front:
+    - {fileID: 21300000, guid: ad01b643b182a1a45a06f7b586d0bbd4, type: 3}
+    - {fileID: 21300000, guid: 643227e54d6d12e45b91ebd7e9e59ad7, type: 3}
+  walk:
+    side:
+    - {fileID: 21300000, guid: 562aeb48db7f6884285db9219d5ca169, type: 3}
+    - {fileID: 21300000, guid: a272ea9cb49006548ac87e6e367b41d9, type: 3}
+    - {fileID: 21300000, guid: 95e68db99b1111147881c73eac1053c9, type: 3}
+    - {fileID: 21300000, guid: 1713792da1ba37c4dbce9231a9790343, type: 3}
+    back:
+    - {fileID: 21300000, guid: ba4ad8b42698d3541843fe36285fac53, type: 3}
+    - {fileID: 21300000, guid: a1edbcbb1f884ce48978798c998adbc2, type: 3}
+    - {fileID: 21300000, guid: 2f1e194710b8bdb4fb62cc18a980339c, type: 3}
+    - {fileID: 21300000, guid: a7867e2ba4e5ccd4aa2d978fbeec3f64, type: 3}
+    front:
+    - {fileID: 21300000, guid: aefd7f1b2154021498301c8ed9aa5301, type: 3}
+    - {fileID: 21300000, guid: df8b972d543e3bf4a822c882bfe24294, type: 3}
+    - {fileID: 21300000, guid: aeeb5192c8aa60e4eb0ccc08484c649e, type: 3}
+    - {fileID: 21300000, guid: 782fa7c0cdfaa2345a72e1759f2a7572, type: 3}
+  attack: []
+  block: {fileID: 0}
+  hurt: {fileID: 0}
+  defeated: {fileID: 0}
+  idleFramesPerSecond: 2
+  walkFramesPerSecond: 8

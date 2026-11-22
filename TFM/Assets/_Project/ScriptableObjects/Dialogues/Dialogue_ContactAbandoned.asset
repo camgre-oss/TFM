@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b65fef525fa80bf4db6bd6cd42d04f7b, type: 3}
+  m_Name: Dialogue_ContactAbandoned
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Dialogue.DialogueData
+  lines:
+  - speaker:
+      en: "Do\xF1a In\xE9s"
+      es: "Do\xF1a In\xE9s"
+    speakerColor: {r: 0.18, g: 0.36, b: 0.24, a: 1}
+    text:
+      en: Shut the door behind you. All of Quito woke to the prison bells.
+      es: "Cierra la puerta. Todo Quito amaneci\xF3 con las campanas del penal."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: flag.contact_reached
+  - speaker:
+      en: "Do\xF1a In\xE9s"
+      es: "Do\xF1a In\xE9s"
+    speakerColor: {r: 0.18, g: 0.36, b: 0.24, a: 1}
+    text:
+      en: They say one man got out, alone. The others will pay for it unless we move
+        fast.
+      es: "Dicen que sali\xF3 un solo hombre. Los dem\xE1s lo pagar\xE1n si no nos
+        movemos r\xE1pido."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: Sombra
+      es: Sombra
+    speakerColor: {r: 0.17, g: 0.22, b: 0.36, a: 1}
+    text:
+      en: I need a roof, and news from the north.
+      es: Necesito un techo, y noticias del norte.
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Do\xF1a In\xE9s"
+      es: "Do\xF1a In\xE9s"
+    speakerColor: {r: 0.18, g: 0.36, b: 0.24, a: 1}
+    text:
+      en: You will have both. The patriots of Quito have been waiting for you.
+      es: "Tendr\xE1s las dos cosas. Los patriotas de Quito te estaban esperando."
+    options: []
+    nextLine: -1
+    isLast: 1
+    raiseFlag: flag.demo_complete

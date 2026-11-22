@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8da19a5f4eb2c24eba968aa3bbe4155, type: 3}
+  m_Name: Enemy_ExitWarden
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.AI.EnemyProfile
+  displayName:
+    en: Warden of the gate
+    es: Responsable de la salida
+  maxHealth: 120
+  damage: 25
+  armor: 0.2
+  sweepResistance: 1
+  patrolSpeed: 1.6
+  chaseSpeed: 3.4
+  patrolWait: 1.5
+  visionRange: 14
+  visionHalfAngle: 180
+  closeDetectRange: 1.4
+  hearingRadius: 4
+  suspicionSeconds: 1.2
+  calmDownSeconds: 3
+  reactionSeconds: 0.5
+  loseSightSeconds: 4
+  alertShareRadius: 7
+  attackRange: 2.2
+  attackDepth: 1.1
+  attackWindup: 0.7
+  attackRecovery: 0.4
+  attackCooldown: 0.7
+  attackBox: {x: 2.8, y: 1.7, z: 2}
+  staggerSeconds: 0.28
+  stunSeconds: 1.8
+  blockChance: 0.4
+  blockReduction: 0.7
+  counterWindupScale: 0.6

@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b65fef525fa80bf4db6bd6cd42d04f7b, type: 3}
+  m_Name: Dialogue_PrisonerDecision
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Dialogue.DialogueData
+  lines:
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: Sombra? They said you would hang at first light, in front of the whole
+        city.
+      es: "\xBFSombra? Dec\xEDan que te colgar\xEDan con la primera luz, delante
+        de toda la ciudad."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: Sombra
+      es: Sombra
+    speakerColor: {r: 0.17, g: 0.22, b: 0.36, a: 1}
+    text:
+      en: They will have to find me first. I have the keys to the block.
+      es: "Primero tendr\xE1n que encontrarme. Tengo las llaves del bloque."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: Then listen. There are twenty of us in here. Open these cells and the guard
+        will not know where to look... but every lock you turn is time you do not
+        have.
+      es: "Entonces escucha. Somos veinte aqu\xED dentro. Abre estas celdas y la
+        guardia no sabr\xE1 a d\xF3nde mirar... pero cada cerradura que abras es
+        tiempo que no tienes."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: What will you do?
+      es: "\xBFQu\xE9 vas a hacer?"
+    options:
+    - direction: 0
+      text:
+        en: Free everyone.
+        es: Liberar a todos.
+      nextLine: 4
+      raiseFlag: decision.freed
+    - direction: 1
+      text:
+        en: I can't. I go on alone.
+        es: No puedo. Sigo solo.
+      nextLine: 6
+      raiseFlag: decision.abandoned
+    - direction: 2
+      text:
+        en: Who are you?
+        es: "\xBFQui\xE9n eres?"
+      nextLine: 8
+      raiseFlag: 
+    - direction: 3
+      text:
+        en: What lies ahead?
+        es: "\xBFQu\xE9 hay m\xE1s adelante?"
+      nextLine: 9
+      raiseFlag: 
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: God bless you! We will fill the courtyard with noise; they will all come
+        running for us.
+      es: "\xA1Dios te bendiga! Llenaremos el patio de ruido; vendr\xE1n todos corriendo
+        por nosotros."
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: Take the east gallery of the courtyard while they chase us. It will be
+        clear.
+      es: "Toma la galer\xEDa este del patio mientras nos persiguen. Estar\xE1 despejada."
+    options: []
+    nextLine: -1
+    isLast: 1
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: I understand. Not all of us get out tonight.
+      es: Lo entiendo. No todos salimos esta noche.
+    options: []
+    nextLine: -1
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: The courtyard is full of guards. May God walk with you, because we cannot.
+      es: "El patio est\xE1 lleno de guardias. Que Dios te acompa\xF1e, porque nosotros
+        no podemos."
+    options: []
+    nextLine: -1
+    isLast: 1
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: "Tom\xE1s Ayala, printer. I set the type for the broadsheets of the Tenth
+        of August. That ink cost me three years."
+      es: "Tom\xE1s Ayala, impresor. Compuse los pasquines del Diez de Agosto. Esa
+        tinta me cost\xF3 tres a\xF1os."
+    options: []
+    nextLine: 3
+    isLast: 0
+    raiseFlag: 
+  - speaker:
+      en: "Tom\xE1s, prisoner"
+      es: "Tom\xE1s, preso"
+    speakerColor: {r: 0.56, g: 0.23, b: 0.2, a: 1}
+    text:
+      en: Your blade is with the confiscated goods, past this block. Then the service
+        corridor, the courtyard and the outer gate. The warden never leaves that
+        gate.
+      es: "Tu arma est\xE1 con los objetos confiscados, pasando este bloque. Despu\xE9s,
+        el corredor de servicio, el patio y la puerta exterior. El responsable de
+        la salida nunca se aparta de esa puerta."
+    options: []
+    nextLine: 3
+    isLast: 0
+    raiseFlag: 

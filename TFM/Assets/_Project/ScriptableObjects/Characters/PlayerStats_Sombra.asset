@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06f1e6aaf0127184aa9a6b1c26f61131, type: 3}
+  m_Name: PlayerStats_Sombra
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Player.PlayerStats
+  maxHealth: 100
+  postHitInvulnerability: 0.5
+  staggerSeconds: 0.3
+  knockbackSpeed: 4
+  walkSpeed: 3.2
+  sprintSpeed: 5.6
+  acceleration: 30
+  combatDepthFactor: 0.6
+  comboDamage:
+  - 10
+  - 10
+  - 18
+  attackWindup: 0.08
+  attackRecovery: 0.24
+  comboWindow: 0.45
+  attackReach: 0.9
+  attackBox: {x: 1.6, y: 1.5, z: 2.2}
+  attackStepSpeed: 2.5
+  hitstop: 0.04
+  blockReduction: 0.8
+  blockMoveFactor: 0.35
+  sweepDamage: 8
+  sweepCooldown: 4
+  sweepSeconds: 0.35
+  sweepBox: {x: 3.2, y: 0.9, z: 2.4}
+  dodgeDistance: 3.5
+  dodgeSeconds: 0.25
+  dodgeInvulnerability: 0.25
+  dodgeCooldown: 0.5
+  bandageHeal: 40
+  bandageSeconds: 0.6

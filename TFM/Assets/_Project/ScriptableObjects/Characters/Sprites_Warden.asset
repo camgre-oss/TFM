@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e148c5f108a2fb489a47f0035e99306, type: 3}
+  m_Name: Sprites_Warden
+  m_EditorClassIdentifier: Assembly-CSharp::OurLiberty.Core.SpriteSet
+  idle:
+    side:
+    - {fileID: 21300000, guid: dfff51270db27e74cac3fef73e774a16, type: 3}
+    - {fileID: 21300000, guid: 432f3053ec2f4574ba4266cac5caba47, type: 3}
+    back:
+    - {fileID: 21300000, guid: 0d8686fbd56e3b34e88c01c54ab23a8b, type: 3}
+    - {fileID: 21300000, guid: 03f6500162d8fc84e9bf8e1875216a6c, type: 3}
+    front:
+    - {fileID: 21300000, guid: 6ff737623a40b624bae1a1b367f3423b, type: 3}
+    - {fileID: 21300000, guid: a1aad8aa147db334780a22308e224155, type: 3}
+  walk:
+    side:
+    - {fileID: 21300000, guid: a984c24641c1a0b4db8f40b8adf80689, type: 3}
+    - {fileID: 21300000, guid: dabc82bd81e7da9478be9f2c803c6654, type: 3}
+    - {fileID: 21300000, guid: df788f2b2e42f7d49ad14206cef8b749, type: 3}
+    - {fileID: 21300000, guid: 3bd77ab1f06bc324b8432d363edfa5cf, type: 3}
+    back:
+    - {fileID: 21300000, guid: f9d6b8e413302fc46b232d0840b70172, type: 3}
+    - {fileID: 21300000, guid: 03f58d3a2cd7f2d418ecaa5c4b85c3f8, type: 3}
+    - {fileID: 21300000, guid: 9b4f15341fce48f4c806ab21a8613fd2, type: 3}
+    - {fileID: 21300000, guid: 50eebf99f2fd52f469f1cbf4324aa607, type: 3}
+    front:
+    - {fileID: 21300000, guid: 9dfdfd4d0f8ab0e4b853ab1f5edece66, type: 3}
+    - {fileID: 21300000, guid: 08caded6bbc1c8f4a96e4257b60302e2, type: 3}
+    - {fileID: 21300000, guid: e2d0b4a584cf05746929fe33ad9de6c2, type: 3}
+    - {fileID: 21300000, guid: 2931d7ae8250e7844a4371ea6053b8cd, type: 3}
+  attack:
+  - {fileID: 21300000, guid: 950050396936d5443b5b225257531d62, type: 3}
+  - {fileID: 21300000, guid: fef1dfd5fb6b60943860300e12e8d6ce, type: 3}
+  - {fileID: 21300000, guid: 2c4e90c59bc0ed44a8ec36be81080daf, type: 3}
+  block: {fileID: 21300000, guid: e257515009f1d5040b6589c92f1288b7, type: 3}
+  hurt: {fileID: 21300000, guid: 988710a94733b34438fa661da1e908e3, type: 3}
+  defeated: {fileID: 21300000, guid: 93b8b351fe4f7a447a6407b0cd49bbfd, type: 3}
+  idleFramesPerSecond: 2
+  walkFramesPerSecond: 8
